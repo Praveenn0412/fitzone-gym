@@ -1,0 +1,50 @@
+function calculateBMI() {
+
+let weight = document.getElementById("weight").value;
+
+let height = document.getElementById("height").value / 100;
+
+let bmi = (weight / (height * height)).toFixed(1);
+
+let result = "";
+
+if (bmi < 18.5) {
+    result = "Underweight";
+}
+else if (bmi < 25) {
+    result = "Normal Weight";
+}
+else if (bmi < 30) {
+    result = "Overweight";
+}
+else {
+    result = "Obese";
+}
+
+document.getElementById("result").innerHTML =
+`Your BMI: <b>${bmi}</b> (${result})`;
+
+}
+section{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+footer{
+    margin-top:50px;
+}
